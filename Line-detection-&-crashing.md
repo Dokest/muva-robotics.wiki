@@ -9,4 +9,4 @@ Over the color filter, I have chosen a "height" (*y* coordinate on the image) ov
 
 The image also contains the debug information about the velocity and the steering of the car.
 
-I also implemented a naive velocity and steering that handles straight lines correctly, but crashes on the first curve. I am waiting for the PID lesson before I try to implement a more complex logic to handle the curve.
+I also implemented a naive velocity and steering algorithm that handles straight lines correctly, but crashes on the first curve. I am waiting for the PID lesson before I try to implement a more complex logic to handle the curve.
