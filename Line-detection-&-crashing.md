@@ -8,3 +8,5 @@ Over the color filter, I have chosen a "height" (*y* coordinate on the image) ov
 ![show_target_point (Small)](https://github.com/Dokest/muva-robotics/assets/35165785/1258bb68-d8d2-40ef-814f-7962d48ad538)
 
 The image also contains the debug information about the velocity and the steering of the car.
+
+I also implemented a naive velocity and steering that handles straight lines correctly, but crashes on the first curve. I am waiting for the PID lesson before I try to implement a more complex logic to handle the curve.
