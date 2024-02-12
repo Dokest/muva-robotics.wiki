@@ -1,4 +1,3 @@
-# Line detection
 Currently I am using a color filter to detect the red line that the car has to follow. To do so, the camera view is converted into HSV and then a color filter looking for red saturated hue is applied. The result is the following image:
 
 ![color_filter (Small)](https://github.com/Dokest/muva-robotics/assets/35165785/a5e11db1-b205-497d-9668-8cd3fafc8edb)
