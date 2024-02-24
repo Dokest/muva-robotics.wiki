@@ -1,3 +1,4 @@
+# Log 1: Line detection & crashing
 Currently I am using a color filter to detect the red line that the car has to follow. To do so, the camera view is converted into HSV and then a color filter looking for red saturated hue is applied. The result is the following image:
 
 ![color_filter (Small)](https://github.com/Dokest/muva-robotics/assets/35165785/a5e11db1-b205-497d-9668-8cd3fafc8edb)
@@ -9,3 +10,16 @@ Over the color filter, I have chosen a "height" (*y* coordinate on the image) ov
 The image also contains the debug information about the velocity and the steering of the car.
 
 I also implemented a naive velocity and steering algorithm that handles straight lines correctly, but crashes on the first curve. I am waiting for the PID lesson before I try to implement a more complex logic to handle the curve.
+
+# Log 2: Introducing PD
+As a first approximation to a real solution, I have implemented a simple PD for the steering while keeping the velocity somewhat constant (can only go lower when the car does not find the line).
+
+I have a found a pair of _Kd_ & _Ke_ that allows the car to finish the circuit at velocity 2 with a bit of line-loss in some curves. This is the first time the car has been able to finish the circuit, so it's already a huge advancement.
+
+The car can also finish the circuit at velocity 1 much more stably, but also takes too much time.
+
+At velocity 3, the car does not seem to be able to pass through the tight curves at the end of the circuit while keeping the 3 speed, it lowers to 1.5 and then finishes.
+
+I have also added the normalized error to the debug screen, so it becomes easier to tweak the values of the PD.
+![debug_info (Custom)](https://github.com/Dokest/muva-robotics/assets/35165785/9284ff08-6e86-4649-802e-e1a11f5011bf)
+
