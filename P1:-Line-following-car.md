@@ -21,7 +21,7 @@ The car can also finish the circuit at velocity 1 much more stably, but also tak
 At velocity 3, the car does not seem to be able to pass through the tight curves at the end of the circuit while keeping the 3 speed, it lowers to 1.5 and then finishes.
 
 I have also added the normalized error to the debug screen, so it becomes easier to tweak the values of the PD.
-![debug_info (Custom)](https://github.com/Dokest/muva-robotics/assets/35165785/9284ff08-6e86-4649-802e-e1a11f5011bf)
+![debug_info (Custom) (1)](https://github.com/Dokest/muva-robotics/assets/35165785/b9400402-89b6-4e4e-a469-eb46c83ef4cf)
 
 The height at which the line detection is done has been lowered, so the decisions the car makes are more short term.
 
