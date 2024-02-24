@@ -25,3 +25,10 @@ I have also added the normalized error to the debug screen, so it becomes easier
 
 The height at which the line detection is done has been lowered, so the decisions the car makes are more short term.
 
+# Log 3: Using two PDs
+I have added an extra PD for the velocity control, and also adjusted the steering PD so it is a bit less wobbly on curves. With all these additions, the car can finish the circuit on ~170s (based on the top right counter).
+
+The way the velocity PD works is by having a base velocity applied before the PD. The PD is applied as a subtraction based on the absolute error, I only care about the absolute of the error as it does not matter the direction of the error, I only care about the magnitude.
+
+The car is able to finish the circuit with a base velocity of 3 while not going perfectly over the line in the corners. Although it seems more stable that in the **log 2** at 3 velocity (without the velocity PD).
+
