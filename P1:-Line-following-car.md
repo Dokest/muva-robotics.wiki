@@ -23,3 +23,5 @@ At velocity 3, the car does not seem to be able to pass through the tight curves
 I have also added the normalized error to the debug screen, so it becomes easier to tweak the values of the PD.
 ![debug_info (Custom)](https://github.com/Dokest/muva-robotics/assets/35165785/9284ff08-6e86-4649-802e-e1a11f5011bf)
 
+The height at which the line detection is done has been lowered, so the decisions the car makes are more short term.
+
