@@ -53,7 +53,7 @@ This trick is implemented inside the loop as this:
 
 The `total_time` variable is a accumulator of the simulation time (the `delta_time` (*dt*) in the PD formula), as soon as the `total_time` variable reaches more than 2 seconds, the controller will run and the car will start to move.
 
-The current times in each circuit goes (in simulation time):
+The current times in each circuit are (in simulation time):
 * Simple: 1.17 minutes
 * Montmelo: 2.55 minutes
 * Nürburgring: 2.15 minutes
