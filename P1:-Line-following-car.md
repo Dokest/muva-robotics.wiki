@@ -32,3 +32,30 @@ The way the velocity PD works is by having a base velocity applied before the PD
 
 The car is able to finish the circuit with a base velocity of 3 while not going perfectly over the line in the corners. Although it seems more stable that in the **log 2** at 3 velocity (without the velocity PD).
 
+# Log 4: Improving times
+After a lot of tweaking, the car is able to complete multiple circuits at a decent base speed of 4.5m/s. To do so, the steering and the velocity PD have been greatly adjusted (multiple hours of tweaks) that enable the car to handle curves with just a bit a wobbliness.
+
+## Delayed initialization
+Also, a trick has been implemented so the car does not start up with a frame of the last run (as this sometimes caused the car to go detect a lot of error before even beginning).
+
+Before the controller begins controlling the car, at least two full seconds must pass. This gives enough time for the simulation to place the car in the starting line, and makes sure the initialization is always correct.
+
+This trick is implemented inside the loop as this:
+```python
+    if total_time < 2:
+      total_time += delta_time # Accumulate the time
+      apply_velocity_and_direction(0, 0) # Make sure the car is stopped
+      
+      GUI.showImage(camera) # Show the camera view
+    else:
+      # Handle controller
+```
+
+The `total_time` variable is a accumulator of the simulation time (the `delta_time` (*dt*) in the PD formula), as soon as the `total_time` variable reaches more than 2 seconds, the controller will run and the car will start to move.
+
+The current times in each circuit goes (in simulation time):
+* Simple -> 1.17 minutes
+* Montmelo -> 2.55 minutes
+* Nürburgring -> 2.15 minutes
+
+
