@@ -58,4 +58,6 @@ The current times in each circuit are (in simulation time):
 * Montmelo: 2.55 minutes
 * Nürburgring: 2.15 minutes
 
+> This trick adds an extra two seconds to the simulation time in all circuits, the delay time can be lowered if desired.
+
 
