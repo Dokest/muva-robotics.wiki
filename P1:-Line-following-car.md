@@ -35,7 +35,7 @@ The car is able to finish the circuit with a base velocity of 3 while not going 
 # Log 4: Improving times
 After a lot of tweaking, the car is able to complete multiple circuits at a decent base speed of 4.5m/s. To do so, the steering and the velocity PD have been greatly adjusted (multiple hours of tweaks) that enable the car to handle curves with just a bit a wobbliness.
 
-Because of my way of finding the _centroid_, I can manually adjust how far the car can detect the error, this value has also been adjusted to improve the responsiveness of the car.
+Because of my way of finding the error (_centroid_ of the line), I can manually adjust how far the car can detect this error. This distance value has also been adjusted to improve the responsiveness of the car.
 
 ## Delayed initialization
 Also, a trick has been implemented so the car does not start up with a frame of the last run (as this sometimes caused the car to go detect a lot of error before even beginning).
