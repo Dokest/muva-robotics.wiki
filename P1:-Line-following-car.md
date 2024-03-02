@@ -74,6 +74,6 @@ These are the finals tweaks made to the controller to achieve the result shown i
 
 The distance at which the controller looks to has been moved further, this together with some minor adjustments to the steering PD have greatly improved the smoothness of turning.
 
-## Stabilizing the car
+## Steering Stabilization
 A *delayed* dead zone has also been implemented to reduce wobbliness in corners. This *delayed* dead zone works by detecting when the car has maintained a *low error* during one second, if so, the steering is set to zero. If not, the steering is calculated using the PD. The *delay* is necessary as the car would otherwise create a zigzag-like movement over long straight sections, and it would wreck on curves, as the steering would be set to zero in each instance of low error creating over-the-line uncontrolled straight behaviour (zigzag).
 
