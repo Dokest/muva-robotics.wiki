@@ -12,7 +12,7 @@ Before doing the normalization and transformation, borders are extracted from th
 The reconstruction begins then when a border pixel is encountered. First, the algorithm generates a patch of size (11, 11) around the border pixel (in the color image) and searches for that patch in the right image. To do so, the algorithm creates patches of the same size on the same vertical line (_see Note 1_), and then compares the left and right patches using SAD. The algorithm is only interested in the x coordinate where the less minimum difference is found. This x coordinate represents the most likely place where the patch is in the right image.
 After a match is found, the algorithm can backproject both the left pixel coordinates and the right pixel coordinates back into 3D in the scene space.
 
-Now is time to triangulate the position, to do so, and because of _Note 1_, the algorithm is capable of ignoring the Y coordinate, and so, the intersection can be calculated in 2D. This draw should help understand, that if you see the points from above, the intersection happens in 2D, and so the Y coordinate can be ignored.
+Now is time to triangulate the position, to do so, and because of _Note 1_, the algorithm is capable of ignoring the Y coordinate, and so, the intersection can be calculated in 2D. This drawing should help understand that if you see the points from above, the intersection happens in 2D, and so the Y plane can be ignored.
 
 ![Top view](https://github.com/Dokest/muva-robotics/assets/35165785/87af4051-9063-4298-94f9-a0482ae3d354)
 
