@@ -24,7 +24,7 @@ The setup provided with the stereo image is canonical, and so, a interest point 
 ![stereo](https://github.com/Dokest/muva-robotics/assets/35165785/e6a8828b-3e3f-4b57-b735-1d46654628cb)
 
 # Results
-The result ([video](https://urjc-my.sharepoint.com/:v:/g/personal/j_morenof_2019_alumnos_urjc_es/Eep0511tD95Mgl6dQOcr8iYBCygCap0M3KK1VvybVSf1dw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0i2BYT)) is a 3D reconstruction of the problem.
+The result ([video](https://urjc-my.sharepoint.com/:v:/g/personal/j_morenof_2019_alumnos_urjc_es/Eep0511tD95Mgl6dQOcr8iYBCygCap0M3KK1VvybVSf1dw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0i2BYT)) is a 3D reconstruction of the problem. As it can be seen in the images, different points have different depths in the 3D projection.
 
 ![result-front](https://github.com/Dokest/muva-robotics/assets/35165785/e1e12ee5-5660-42a8-9cc8-09365ab4c403)
 ![result-side](https://github.com/Dokest/muva-robotics/assets/35165785/e1c30f77-fbd8-425c-82e1-dcdacf496812)
