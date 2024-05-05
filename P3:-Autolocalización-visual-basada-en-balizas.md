@@ -7,7 +7,7 @@ Enlace al resultado: [link](https://urjc-my.sharepoint.com/:v:/g/personal/j_more
 Para el desarrollo de la práctica se ha utilizado OpenCV, por sus funciones de calibración y optimización. Y como marcadores se han utilizado marcadores ARUCO.
 
 ## Calibración
-Lo primero que es necesario realizar es una calibración de la cámara a usar. Para ello se han tomado múltiples imágenes de una plantilla CHARUCO. El programa proporcionado cuenta con un script de calibración que dadas las imágenes realiza la calibración y guarda en disco dos archivos. Por un lado se guarda la matriz de la cámara y por otro lado se guardan unos coeficientes que devuelve OpenCV.
+Lo primero que es necesario realizar es una calibración de la cámara a usar. Para ello se han tomado múltiples imágenes de una plantilla CHARUCO. El programa proporcionado cuenta con un script de calibración que dadas varias imágenes de la plantilla CHARUCO guarda en disco dos archivos, la matriz de la cámara y por otro lado se guardan unos coeficientes que devuelve OpenCV.
 
 ## Estimación de la posición
 El script de calibración comienza con la carga del video sobre el cual se va a estimar la posición. El programa esta desarrollado de forma que se pueda cambiar fácilmente entre el _source_ del video ya sea uno pre-grabado o uno que se grabe en el momento.
