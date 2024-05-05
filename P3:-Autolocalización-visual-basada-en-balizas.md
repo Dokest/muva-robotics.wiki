@@ -6,7 +6,7 @@ Para el desarrollo de la práctica se ha utilizado OpenCV, que gracias a sus fun
 
 # Problemas encontrados
 Algunos de los problemas que han surgido a lo largo de la realización de la práctica han sido:
-## _Matplotlib _dibuja muy lento con _imshow_
+## _Matplotlib_ dibuja muy lento con _imshow_
 Este problema me surgía al intentar visualizar los resultados, y se debía a que se estaba usando un plot con dos "axes", pero el que representa a la imagen no se estaba limpiando entre ejecuciones del bucle por lo que cada vez iba más lento.
 
 
