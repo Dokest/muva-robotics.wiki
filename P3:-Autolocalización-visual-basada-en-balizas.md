@@ -12,7 +12,7 @@ Lo primero que es necesario realizar es una calibración de la cámara a usar. P
 ## Estimación de la posición
 El script de calibración comienza con la carga del vídeo sobre el cual se va a estimar la posición. El programa está desarrollado de forma que se pueda cambiar fácilmente entre la fuente del vídeo, ya sea uno pre-grabado o uno que se grabe en el momento.
 
-A partir de los datos de calibración ya cargados y el frame actual, se procede primero a la detección del marcador ARUCO, y después a la optimización del problema de estimación. El planteamiento del problema de optimización es posible gracias a la relación entre el tamaño en la imagen (en pixeles) del marcador detectado, y el conocimiento del tamaño real del mismo marcador. Como se puede ver en la siguiente imagen, el marcador ARUCO se está detectando correctamente.
+A partir de los datos de calibración ya cargados y el frame actual, se procede primero a la detección del marcador ARUCO, y después a la optimización del problema de estimación. El planteamiento del problema de optimización es posible gracias a la relación entre el tamaño en la imagen del marcador detectado (en píxeles), y el conocimiento del tamaño real del mismo marcador (en metros). Como se puede ver en la siguiente figura, el marcador ARUCO se está detectando correctamente.
 
 ![image](https://github.com/Dokest/muva-robotics/assets/35165785/51b764e6-5acf-4540-b760-bddd5ac08bd1)
 
