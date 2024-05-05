@@ -16,15 +16,15 @@ A partir de los datos de calibración ya cargados y el frame actual, se procede 
 
 ![image](https://github.com/Dokest/muva-robotics/assets/35165785/51b764e6-5acf-4540-b760-bddd5ac08bd1)
 
-En mi caso, el tamaño real del marcador no es exacto, debido a que se ha hecho zoom sobre la imagen del marcador en la pantalla de la tableta, aun así el resultado es muy cercano a la realidad. Para mostrar esto, se le da la vuelta al problema, y una vez detectados los puntos en la imagen y conociendo los puntos 3D, se reproyectan los puntos 3D para ver como de cerca están:
+En mi caso, el tamaño real del marcador no es exacto, debido a que se ha hecho zoom sobre la imagen del marcador en la pantalla de la tableta. Aun así el resultado es muy cercano a la realidad. Para mostrar esto, se le da la vuelta al problema, y una vez detectados los puntos en la imagen y conociendo los puntos 3D, se reproyectan los puntos 3D para ver cómo de cerca están de las esquinas del marcador:
 
 ![image](https://github.com/Dokest/muva-robotics/assets/35165785/d8ad9b00-4b67-4401-9dcf-88716d69e910)
 
-Otra forma de comprobar que se está obteniendo una solución con sentido espacial es dibujar los ejes sobre la imagen, para ello, OpenCV dispone de una función llamada _drawFrameAxes_, que nos permite realizar la siguiente visualización:
+Otra forma de comprobar que se está obteniendo una solución con sentido espacial es dibujar los ejes 3D sobre la imagen, para ello, OpenCV dispone de una función llamada _drawFrameAxes_, que nos permite realizar la siguiente visualización:
 
 ![image](https://github.com/Dokest/muva-robotics/assets/35165785/64569e17-f7d9-4315-a738-e212505839a1)
 
-Una vez que el problema de optimización nos devuelve unos valores, el programa dispone de una cola que permite mostrar un trazo histórico de por donde ha pasado la cámara en los últimos 20 frames. Por último, se muestran también los ejes de la cámara, así como una pirámide que muestra la orientación de la misma.
+Una vez que el problema de optimización nos devuelve unos valores, el programa dispone de una cola que permite mostrar un trazo histórico de por dónde ha pasado la cámara en los últimos 20 frames. Por último, se muestran también los ejes de la cámara, así como una pirámide que muestra la orientación de la misma.
 
 Enlace al resultado: [link](https://urjc-my.sharepoint.com/:v:/g/personal/j_morenof_2019_alumnos_urjc_es/EUoPAVDLNj5Ng_kUKhXtPGgBf1uxfZAbaI2HKl9E_R9lag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fdyp8O)
 
