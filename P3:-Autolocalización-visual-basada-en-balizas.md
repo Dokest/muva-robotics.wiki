@@ -2,7 +2,21 @@
 Esta práctica consistía en el cálculo de una estimación de la posición de la cámara utilizando _frames_ de video, en concreto se ha utilizado un video grabado con anterioridad.
 
 # Desarrollo
-Para el desarrollo de la práctica se ha utilizado OpenCV, que gracias a sus funciones de calibración y optimización.
+Para el desarrollo de la práctica se ha utilizado OpenCV, que gracias a sus funciones de calibración y optimización. Y como marcadores se ha utilizado ARUCO.
+
+## Calibración
+Lo primero que es necesario realizar es una calibración de la cámara a usar. Para ello se han tomado múltiples imágenes de una plantilla CHARUCO. El programa proporcionado cuenta con un script de calibración que dadas las imagenes realiza la calibración y guarda en disco dos archivos. Por un lado se guarda la matriz de la cámara y por otro lado se guardan unos coeficientes que devuelve OpenCV.
+
+## Estimación de la posición
+El script de calibración comienza con la carga del video sobre el cual se va a estimar la posición. El programa esta desarrollado de forma que se pueda cambiar fácilmente entre el _source_ del video ya sea uno pre-grabado o uno que se grabe en el momento.
+
+A partir de los datos de calibración ya cargados y el frame actual, se procede primero a la detección del marcador ARUCO, y después a la optimización del problema de estimación. El planteamiento del problema de optimización es posible gracias a la relación entre el tamaño en la imagen (en pixeles) del marcador detectado, y el conocimiento del tamaño real del mismo marcador.
+
+En mi caso, el tamaño real del marcador no es exacto, debido a que se ha realizado zoom sobre la imagen del marcador en la pantalla de la tableta donde se muestra el marcador, aun así el resultado es muy cercano a la realidad.
+
+Una vez que el problema de optimización nos devuelve unos valores, el programa dispone de una cola que permite mostrar un trazo histórico de por donde ha pasado la cámara en los últimos 20 frames. Por último, se muestran también los ejes de la cámara, así como una pirámide que muestra la orientación de la misma.
+
+
 
 # Problemas encontrados
 Algunos de los problemas que han surgido a lo largo de la realización de la práctica han sido:
