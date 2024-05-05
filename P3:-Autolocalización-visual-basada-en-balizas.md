@@ -16,7 +16,7 @@ A partir de los datos de calibración ya cargados y el frame actual, se procede 
 
 ![image](https://github.com/Dokest/muva-robotics/assets/35165785/51b764e6-5acf-4540-b760-bddd5ac08bd1)
 
-En mi caso, el tamaño real del marcador no es exacto, debido a que se ha realizado zoom sobre la imagen del marcador en la pantalla de la tableta donde se muestra el marcador, aun así el resultado es muy cercano a la realidad. Para mostrar esto, se le da la vuelta al problema, y una vez detectados los puntos en la imagen y conociendo los puntos 3D, se reproyectan los puntos 3D para ver como de cerca están:
+En mi caso, el tamaño real del marcador no es exacto, debido a que se ha hecho zoom sobre la imagen del marcador en la pantalla de la tableta, aun así el resultado es muy cercano a la realidad. Para mostrar esto, se le da la vuelta al problema, y una vez detectados los puntos en la imagen y conociendo los puntos 3D, se reproyectan los puntos 3D para ver como de cerca están:
 
 ![image](https://github.com/Dokest/muva-robotics/assets/35165785/d8ad9b00-4b67-4401-9dcf-88716d69e910)
 
