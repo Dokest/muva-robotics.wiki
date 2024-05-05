@@ -4,7 +4,7 @@ Esta práctica consistía en el cálculo de una estimación de la posición de l
 Enlace al resultado: [link](https://urjc-my.sharepoint.com/:v:/g/personal/j_morenof_2019_alumnos_urjc_es/EUoPAVDLNj5Ng_kUKhXtPGgBf1uxfZAbaI2HKl9E_R9lag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fdyp8O)
 
 # Desarrollo
-Para el desarrollo de la práctica se ha utilizado OpenCV, que gracias a sus funciones de calibración y optimización. Y como marcadores se ha utilizado ARUCO.
+Para el desarrollo de la práctica se ha utilizado OpenCV, por sus funciones de calibración y optimización. Y como marcadores se ha utilizado ARUCO.
 
 ## Calibración
 Lo primero que es necesario realizar es una calibración de la cámara a usar. Para ello se han tomado múltiples imágenes de una plantilla CHARUCO. El programa proporcionado cuenta con un script de calibración que dadas las imagenes realiza la calibración y guarda en disco dos archivos. Por un lado se guarda la matriz de la cámara y por otro lado se guardan unos coeficientes que devuelve OpenCV.
