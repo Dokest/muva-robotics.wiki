@@ -22,9 +22,9 @@ Otra forma de comprobar que se está obteniendo una solución con sentido espaci
 
 ![image](https://github.com/Dokest/muva-robotics/assets/35165785/64569e17-f7d9-4315-a738-e212505839a1)
 
-
-
 Una vez que el problema de optimización nos devuelve unos valores, el programa dispone de una cola que permite mostrar un trazo histórico de por donde ha pasado la cámara en los últimos 20 frames. Por último, se muestran también los ejes de la cámara, así como una pirámide que muestra la orientación de la misma.
+
+Enlace al video: [link](https://urjc-my.sharepoint.com/:v:/g/personal/j_morenof_2019_alumnos_urjc_es/EUoPAVDLNj5Ng_kUKhXtPGgBf1uxfZAbaI2HKl9E_R9lag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fdyp8O)
 
 # Problemas encontrados
 Algunos de los problemas que han surgido a lo largo de la realización de la práctica han sido:
