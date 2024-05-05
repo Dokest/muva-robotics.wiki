@@ -1,6 +1,8 @@
 # Introducción
 Esta práctica consistía en el cálculo de una estimación de la posición de la cámara utilizando _frames_ de video, en concreto se ha utilizado un video grabado con anterioridad.
 
+Enlace al resultado: [link](https://urjc-my.sharepoint.com/:v:/g/personal/j_morenof_2019_alumnos_urjc_es/EUoPAVDLNj5Ng_kUKhXtPGgBf1uxfZAbaI2HKl9E_R9lag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fdyp8O)
+
 # Desarrollo
 Para el desarrollo de la práctica se ha utilizado OpenCV, que gracias a sus funciones de calibración y optimización. Y como marcadores se ha utilizado ARUCO.
 
@@ -24,7 +26,7 @@ Otra forma de comprobar que se está obteniendo una solución con sentido espaci
 
 Una vez que el problema de optimización nos devuelve unos valores, el programa dispone de una cola que permite mostrar un trazo histórico de por donde ha pasado la cámara en los últimos 20 frames. Por último, se muestran también los ejes de la cámara, así como una pirámide que muestra la orientación de la misma.
 
-Enlace al video: [link](https://urjc-my.sharepoint.com/:v:/g/personal/j_morenof_2019_alumnos_urjc_es/EUoPAVDLNj5Ng_kUKhXtPGgBf1uxfZAbaI2HKl9E_R9lag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fdyp8O)
+Enlace al resultado: [link](https://urjc-my.sharepoint.com/:v:/g/personal/j_morenof_2019_alumnos_urjc_es/EUoPAVDLNj5Ng_kUKhXtPGgBf1uxfZAbaI2HKl9E_R9lag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fdyp8O)
 
 # Problemas encontrados
 Algunos de los problemas que han surgido a lo largo de la realización de la práctica han sido:
